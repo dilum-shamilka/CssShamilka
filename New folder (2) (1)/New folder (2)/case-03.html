@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centered Circle</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background-color: white;
+    }
+
+    .container {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .relative-circle {
+      position: relative;
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      background-color: lightgray;
+    }
+
+    .inner-circle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 200px;
+      height: 200px;
+      border: 5px solid red;
+      border-radius: 50%;
+    }
+
+    .absolute-hello {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background-color: #800080;
+      color: white;
+      font-size: 1.5rem;
+      font-weight: bold;
+      text-align: center;
+      line-height: 150px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="relative-circle">
+    <div class="inner-circle">
+      <div class="absolute-hello">
+        Hello
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
